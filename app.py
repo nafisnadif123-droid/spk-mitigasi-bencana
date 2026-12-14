@@ -25,7 +25,16 @@ h1{font-size:1.6rem!important;margin-bottom:0}
 .langkah{min-height:118px;background:#F4F8FB;border:1px solid #DDE5EC;border-radius:10px;padding:12px 16px;height:100%}
 .langkah b{color:#0B6E8A}
 div[data-testid="stTabs"] button{font-weight:600}
-section[data-testid="stSidebar"] div[role="radiogroup"] label{padding:4px 2px}
+section[data-testid="stSidebar"]{background:linear-gradient(180deg,#F7FAFC 0%,#EAF3F8 100%)}
+section[data-testid="stSidebar"] div[role="radiogroup"]{gap:.25rem}
+section[data-testid="stSidebar"] div[role="radiogroup"] label{display:flex;align-items:center;width:100%;padding:.55rem .85rem;border-radius:12px;
+  border:1px solid transparent;cursor:pointer;transition:all .22s ease;margin:0}
+section[data-testid="stSidebar"] label[data-testid="stRadioOption"]>div>div:first-child{display:none}
+section[data-testid="stSidebar"] div[role="radiogroup"] label p{font-size:.95rem;font-weight:500;color:#2B4257;margin:0;transition:color .22s ease}
+section[data-testid="stSidebar"] div[role="radiogroup"] label:hover{background:#DCEBF3;transform:translateX(3px)}
+section[data-testid="stSidebar"] div[role="radiogroup"] label[data-selected="true"]{background:linear-gradient(90deg,#0B6E8A 0%,#1594B5 100%);
+  box-shadow:0 4px 12px rgba(11,110,138,.28);transform:translateX(3px)}
+section[data-testid="stSidebar"] div[role="radiogroup"] label[data-selected="true"] p{color:#fff;font-weight:700}
 </style>""", unsafe_allow_html=True)
 
 # ------------------------------------------------------------------ konstanta
